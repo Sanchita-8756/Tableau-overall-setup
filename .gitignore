@@ -24,3 +24,10 @@ Thumbs.db
 
 # Your file (if you want to exclude it)
 dashboard_app_demo.py
+
+build/
+
+# Node modules
+node_modules/
+
+*.tar

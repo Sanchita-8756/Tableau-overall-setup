@@ -79,7 +79,16 @@ def get_tableau_auth_token():
 
     return TOKEN_CACHE["token"], TOKEN_CACHE["site_id"]
 
-mcp_location = 'C:/Users/sanchita.jain/tableau_mcp/tableau-mcp-pinned/build/index.js'
+base_dir = os.path.dirname(os.path.abspath(__file__))
+
+mcp_location = os.path.join(
+    base_dir,
+    "tableau-mcp-pinned",
+    "build",
+    "index.js"
+)
+print('mcp_location:', mcp_location)
+# mcp_location = 'C:/Users/sanchita.jain/Tableau-overall-setup/Tableau_mcp_starter_kit/tableau-mcp-pinned/build/index.js'
 tool_list = 'list-fields, read-metadata, query-datasource, get-dashboard-filtered-datasources'
 datasource_luid = os.environ.get('FIXED_DATASOURCE_LUID')
 
